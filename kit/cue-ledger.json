@@ -1,0 +1,91 @@
+{
+  "schema": 4,
+  "source_assets": [],
+  "narration": {
+    "path": null,
+    "approved": null,
+    "post_atempo": 1.12,
+    "duration_seconds": null
+  },
+  "beats": [],
+  "required_beat_fields": [
+    "phrase",
+    "episode_time",
+    "source_path",
+    "source_in",
+    "source_out",
+    "native_width",
+    "native_height",
+    "fit_crop",
+    "target_bounds",
+    "cursor_point",
+    "cue_end",
+    "result_state",
+    "sound_event",
+    "privacy_mask"
+  ],
+  "note": "Measure new values. Empty fields are not approvals or verified media.",
+  "instructional_actions": [],
+  "required_action_fields": [
+    "id",
+    "action_type",
+    "phrase",
+    "phrase_start_seconds",
+    "phrase_end_seconds",
+    "episode_action_start_frame",
+    "episode_action_end_frame",
+    "episode_fps",
+    "source_path",
+    "source_in_frame",
+    "source_out_frame",
+    "source_fps",
+    "native_dimensions",
+    "fit_crop",
+    "target_bounds",
+    "actual_ui_change",
+    "retime",
+    "completed_result_state",
+    "result_hold_start_frame",
+    "result_hold_end_frame",
+    "source_motion_evidence",
+    "native_preflight_evidence",
+    "encoded_motion_evidence",
+    "entry_join_evidence",
+    "qa_status"
+  ],
+  "timing_protocol": "docs/method/tutorial-timing.md",
+  "shots": [],
+  "layout_variants": [],
+  "visual_events": [],
+  "generation_jobs": [],
+  "required_shot_fields": [
+    "start",
+    "end",
+    "spoken_beat",
+    "layout",
+    "source",
+    "presenter_coverage",
+    "pose",
+    "important_clear_regions",
+    "visual_events",
+    "sound_events"
+  ],
+  "generation_job_rule": "Current explicit scope/estimate; inspect existing ID/state before submission; never reset a completed receipt",
+  "punch_ins": {
+    "plan": "punch-plan.json",
+    "result": "punch.json",
+    "state": "pending",
+    "share_of_full_avatar_time": null,
+    "note": "Windows come from tools/punch_windows.py; record the share and the frames inspected at each cut."
+  },
+  "proof_area": {
+    "beside_corner_presenter": {
+      "x": 40,
+      "y": 92,
+      "width": 1500,
+      "height": 860
+    },
+    "step_chip_column_x": 1560,
+    "note": "Record any shot whose control or highlighted line sits under the corner presenter, and how it was moved clear."
+  }
+}

@@ -1,0 +1,11 @@
+{
+ "title": "Long-form Video Agent: demo film",
+ "series_head": "Long-form Video Agent · Demo film",
+ "chapters": [
+  "The words set the clock",
+  "Real screens are the proof"
+ ],
+ "tracker_last": "Your move",
+ "chapter_art": ["clock", "site"],
+ "end_hold": 6.0
+}

@@ -1,0 +1,44 @@
+{
+ "title": "Operator Desk episode",
+ "fps": 24,
+ "series_head": "Series name · Episode 1",
+ "chapters": [
+  "First section title",
+  "Second section title"
+ ],
+ "tracker_last": "Your move this week",
+ "end_hold": 6.0,
+ "caption_fixes": {},
+ "chapter_art": [],
+ "chunk_gap": 150,
+ "echo_lines_per_minute": 2.0,
+ "paths": {
+  "words": "",
+  "voice": "",
+  "takes": "",
+  "takes_check": "",
+  "renders": "",
+  "captures": "",
+  "logos": "",
+  "clips3d": "",
+  "music": "",
+  "sfx": "",
+  "out": "out"
+ },
+ "_help": {
+  "words": "word timings on the approved narration's clock: {\"words\": [{\"w\", \"s\", \"e\", \"seg\"}]}",
+  "voice": "the approved narration audio",
+  "takes": "takes.json: each presenter take's place on the narration clock",
+  "takes_check": "takes-check.json with each rendered take's video length (optional until takes exist)",
+  "renders": "folder of <take>.mp4, <take>-alpha.webm and <take>-alpha.json",
+  "captures": "folder of real screen captures",
+  "logos": "folder of official logos with a SOURCE note",
+  "clips3d": "folder of Blender Kit clips and their .track.json",
+  "music": "music bed (.wav)",
+  "sfx": "folder with confirm, exit, marker, move, pop, tap (.wav)",
+  "out": "where stills, test renders, chunks and checks go (relative to the project unless absolute)",
+  "chapter_art": "one icon name per chapter card, in order (icons are in assets/desk-draw.js); empty uses the stock set",
+  "chunk_gap": "shortest render chunk in seconds; lower it when the drive is short of space",
+  "echo_lines_per_minute": "how many on-screen lines a minute may repeat the narration before the build stops (tools/plan_checks.py); null reports only"
+ }
+}

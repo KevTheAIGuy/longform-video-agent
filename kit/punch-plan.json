@@ -1,0 +1,16 @@
+{
+ "schema": 1,
+ "state": "pending; fill in after the approved narration is transcribed and the scenes are timed",
+ "rule": "Full-avatar scenes: full size about 70% of the time, cropped in 40% about 30% of the time. Hard cut in and hard cut back, in the silence before a sentence, never inside a word, on a line where the tighter crop makes sense. The scene opens full size.",
+ "how": "python tools/punch_windows.py <words.json> punch-plan.json -o punch.json   (then --check punch.json before every render)",
+ "fps": 24,
+ "offset": 0,
+ "scenes": [],
+ "scene_fields": {
+  "id": "scene id",
+  "start": "episode seconds",
+  "end": "episode seconds",
+  "keep_full": "optional phrases on lines where the presenter points, gestures wide, or a plate shares the frame",
+  "punch": "optional [{from, to}] phrases to name the lines yourself; leave out to plan automatically"
+ }
+}

@@ -1,0 +1,31 @@
+{
+  "presenter_name": "Your Name",
+  "channel_name": "Your Channel",
+
+  "voice_provider": "elevenlabs",
+  "voice_id": "YOUR_ELEVENLABS_VOICE_ID",
+  "voice_name": "Your Voice",
+  "voice_model": "eleven_v3",
+  "stability": 0.5,
+  "similarity": 0.85,
+  "post_atempo": 1.0,
+
+  "look_id": "YOUR_HEYGEN_AVATAR_LOOK_ID",
+  "engine": "heygen-avatar-6",
+  "resolution": "1080p",
+  "motion_prompt": "Standing, facing the camera head-on, both arms in frame. Warm, confident delivery with natural hand gestures that land on key words; small nods; relaxed shoulders; hands return to rest between gestures; stays centered and does not lean out of frame.",
+  "max_take_seconds": 150,
+
+  "matte_fps": 25,
+
+  "_help": {
+    "presenter_name": "Shown as the 3D name title when the presenter introduces themself.",
+    "voice_id": "The ElevenLabs voice to narrate with (your clone or a library voice). Voices > the voice > ID.",
+    "voice_model": "eleven_v3, eleven_multilingual_v2, eleven_turbo_v2_5 ... whatever your account offers.",
+    "post_atempo": "One pitch-preserving speed-up applied to every voiced segment (1.0 = none, 1.12 = the pace the method was tuned on). Never slow narration to pad a video.",
+    "look_id": "The HeyGen avatar look to render: a 16:9, head-on look of you with both arms visible. Find the id in the HeyGen app or with the HeyGen MCP tool list_avatar_looks.",
+    "engine": "heygen-avatar-6 (Pro) or heygen-avatar-6-turbo (about half the credits). Any engine your look supports works.",
+    "max_take_seconds": "Longest single presenter take. Sections longer than this are split into more takes at segment breaks.",
+    "matte_fps": "Frame rate of the takes HeyGen returns (25 at the time of writing)."
+  }
+}

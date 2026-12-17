@@ -1,0 +1,111 @@
+/* Operator Desk v5 kit. Styles for assets/desk-scenes.js, part of the Operator Desk kit. */
+/* Scene styles on top of the Operator Desk base kit. */
+#media-bin{position:absolute;left:0;top:0;width:0;height:0;overflow:hidden}
+#scenes{position:absolute;inset:0;z-index:2}
+#scenes>section{position:absolute;inset:0}
+#front-layer{position:absolute;inset:0;z-index:9;pointer-events:none}
+
+/* cards inside the 1500x860 box (inner 1380x752) */
+.ep-card{position:absolute;inset:54px 60px;display:flex;flex-direction:column;color:#fff;font-family:Outfit,Arial,sans-serif}
+.ep-card h2{font:700 66px/1.08 Outfit,Arial,sans-serif;margin:20px 0 0;color:#fff}
+.ep-card h2 em,.ep-line em{font-style:normal;background:#ffe14f;color:#10243b;border-radius:10px;padding:0 14px}
+.ep-body{position:relative;flex:1;margin-top:34px;min-height:0}
+.ep-center{display:flex;flex-direction:column;justify-content:center;gap:26px;flex:1}
+.ep-line{font:700 84px/1.08 Outfit,Arial,sans-serif;color:#fff}
+.ep-line.ep-mid{font-size:68px}.ep-line.ep-small{font-size:52px;font-weight:600;color:#d8e6f4}
+.ep-sub{font:600 44px/1.2 Outfit,Arial,sans-serif;color:#aac6e0}
+.ep-note{position:absolute;right:0;top:0;padding:10px 18px;border-radius:12px;border:2px solid #ffd684;color:#ffd684;font:700 26px/1 Outfit,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.ep-foot{font:500 26px/1.25 Outfit,Arial,sans-serif;color:#9fb9d2;margin-top:18px}
+
+/* cost */
+.ep-plans{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.ep-plans.ep-three{grid-template-columns:1fr 1fr 1fr;gap:20px}
+.ep-three .ep-plan{padding:26px 26px}.ep-three .ep-plan b{font-size:36px}.ep-three .ep-plan strong{font-size:96px}.ep-three .ep-plan strong small{font-size:30px;margin-left:8px}.ep-three .ep-plan span{font-size:27px;display:block;min-height:66px}
+.ep-plan.ep-hot{border-color:#ffe14f}
+.ep-trial small{font:700 30px/1 Outfit,Arial,sans-serif;margin-left:14px;opacity:.75}
+.ep-plan{padding:32px 36px;border:3px solid #7e9fba;border-radius:22px;background:#183652;box-shadow:4px 12px 20px #0004}
+.ep-plan b{font:700 40px/1 Outfit,Arial,sans-serif;color:#aac6e0}
+.ep-plan strong{display:block;font:800 120px/1 Outfit,Arial,sans-serif;margin:16px 0 6px;color:#fff}
+.ep-plan strong small{font:600 40px/1 Outfit,Arial,sans-serif;color:#aac6e0;margin-left:12px}
+.ep-plan span{font:600 34px/1.2 Outfit,Arial,sans-serif;color:#aaf6c9}
+.ep-trialrow{display:flex;flex-direction:column;align-items:flex-start;gap:16px;margin-top:26px}
+.ep-trial{padding:18px 28px;border-radius:16px;background:#ffe14f;color:#10243b;font:800 44px/1 Outfit,Arial,sans-serif}
+.ep-trial.ep-link{background:#10243b;color:#fff;border:3px solid #ffe14f;font-size:40px}
+.ep-card em{font-style:normal;background:#ffe14f;color:#10243b;border-radius:10px;padding:0 14px}
+
+/* ending */
+.ep-ask{position:absolute;left:85px;top:300px;width:560px;padding:22px 26px;border-radius:18px;background:#ffe14f;color:#10243b;font:800 38px/1.15 Outfit,Arial,sans-serif;z-index:9;box-shadow:4px 14px 27px #0005}
+
+/* motion graphics inside the 1500x860 box */
+.vx{position:absolute;inset:0;font-family:Outfit,Arial,sans-serif;color:#fff}
+.vx-k{position:absolute;left:60px;top:54px}
+.ep-note.vx-tag{right:60px;top:44px}
+.vx-svg{position:absolute;left:0;top:0;width:1500px;height:860px;overflow:visible}
+.vx-svg text{font-family:Outfit,Arial,sans-serif}
+
+/* the dark full-frame world: chapter board and 3D clips */
+.cut{position:absolute;inset:0;overflow:hidden;background:radial-gradient(1300px 900px at 50% 42%,#14345a 0%,#0b1d33 62%,#061120 100%);font-family:Outfit,Arial,sans-serif;color:#fff}
+.cut-dot{position:absolute;left:-90px;top:-90px;width:180px;height:180px;border-radius:50%;background:#18bfea;filter:blur(46px);opacity:.22}
+.cb-stage{position:absolute;inset:0;perspective:2200px}
+.cb-card{position:absolute;left:0;top:0;width:1104px;height:690px;transform-origin:50% 50%}
+.cb-face{position:absolute;inset:0;border-radius:46px;background:linear-gradient(150deg,#21486e 0%,#10243b 68%);border:6px solid #7e9fba;box-shadow:0 34px 80px #000a;overflow:hidden}
+.cb-in{position:absolute;left:76px;top:124px;right:60px}
+.cb-k{font:800 46px/1 Outfit,Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#ffe14f}
+.cb-t{font:800 100px/1.03 Outfit,Arial,sans-serif;margin-top:30px;width:680px;color:#fff}
+.cb-art{position:absolute;right:50px;bottom:50px;width:290px;height:290px}
+.cb-art svg{width:100%;height:100%}
+.cb-blurwrap{position:absolute;inset:0;border-radius:46px;overflow:hidden;background:#1a3a5a}
+.cb-blurwrap .cb-face{filter:blur(30px);box-shadow:none}
+.cb-frost{position:absolute;inset:0;background:linear-gradient(120deg,#bfe0ff2e,#ffffff0d 40%,#bfe0ff24);border:6px solid #9fc0dc99;border-radius:46px}
+.cb-beam{position:absolute;left:0;top:-12%;width:90px;height:124%;background:linear-gradient(90deg,#ffffff00,#ffffffee 45%,#ffe14f 60%,#ffe14f00);filter:blur(7px);opacity:0}
+.cb-glow{position:absolute;inset:-10px;border-radius:54px;border:10px solid #ffe14f;box-shadow:0 0 60px #ffe14f99;opacity:0}
+.cb-num{position:absolute;left:-30px;top:-30px;width:130px;height:130px;border-radius:50%;background:#ffe14f;color:#10243b;font:800 76px/130px Outfit,Arial,sans-serif;text-align:center;box-shadow:0 12px 28px #0008}
+.cb-ok{position:absolute;right:-26px;top:-26px;width:120px;height:120px;border-radius:50%;background:#aaf6c9;box-shadow:0 12px 28px #0008;opacity:0}
+.cb-ok svg{width:100%;height:100%}
+.cb-head{position:absolute;left:70px;top:52px;font:800 34px/1 Outfit,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#8fb1d0}
+.cb-prog{position:absolute;right:70px;top:60px;display:flex;gap:14px}
+.cb-prog i{width:54px;height:14px;border-radius:7px;background:#35587a}.cb-prog i.on{background:#aaf6c9}.cb-prog i.cur{background:#ffe14f}
+.cb-move{position:absolute;left:50%;top:690px;width:1240px;padding:64px 74px;border-radius:40px;background:#ffe14f;box-shadow:0 34px 80px #000a;opacity:0}
+.cb-move .cb-k{color:#10243b}.cb-move .cb-t{color:#10243b;width:auto;margin-top:22px}
+
+/* words pinned to a 3D clip */
+.c3-pin{position:absolute;left:0;top:0;width:0;height:0}
+.c3-chip{position:absolute;left:0;top:0;white-space:nowrap;padding:14px 26px;border-radius:18px;background:#061120e6;border:3px solid #18bfea;color:#fff;font:800 44px/1 Outfit,Arial,sans-serif;opacity:0}
+.c3-chip.c3-gold{border-color:#facc15;color:#facc15}
+.c3-chip.c3-big{font-size:58px;padding:18px 36px}
+
+/* a graphic shown full frame */
+.fv-host{position:absolute;left:50%;top:50%;width:1500px;height:860px;margin:0}
+
+/* graphics that fly out from behind the full-size presenter */
+#over{position:absolute;inset:0;z-index:3;pointer-events:none}
+.pop-card{position:absolute;border-radius:28px;background:#10243b;border:3px solid #7e9fba;box-shadow:6px 18px 38px #0a162c66;transform-origin:50% 50%;opacity:0;font-family:Outfit,Arial,sans-serif}
+.pop-card.pop-bare{background:none;border:none;box-shadow:none}
+.pop-svg{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible}
+.pop-svg text{font-family:Outfit,Arial,sans-serif}
+.ep-costlogo{position:absolute;right:0;top:-14px;height:52px;width:auto}
+
+/* the section tracker: open space on the right, above the corner presenter */
+.trk{position:absolute;left:1560px;top:100px;width:344px;font-family:Outfit,Arial,sans-serif;color:#10243b}
+.trk-h{font:800 20px/1 Outfit,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#10243b99;margin:0 0 14px 2px}
+.trk-row{display:flex;align-items:flex-start;gap:12px;padding:8px 10px 8px 10px;margin-bottom:6px;border-radius:14px;border:2px solid #10243b00;opacity:0}
+.trk-row b{flex:0 0 34px;height:34px;border-radius:50%;border:2px solid #10243b;font:800 19px/30px Outfit,Arial,sans-serif;text-align:center;color:#10243b}
+.trk-row span{font:700 24px/1.15 Outfit,Arial,sans-serif;padding-top:3px}
+.trk-row.cur{background:#10243b;color:#fff;box-shadow:3px 8px 18px #10243b40}
+.trk-row.cur b{background:#ffe14f;border-color:#ffe14f;color:#10243b}
+.trk-row.done b{background:#10243b;color:#fff}
+
+/* the fast run of clips in the opening */
+.tz-head{position:absolute;left:70px;top:56px;font:800 34px/1 Outfit,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#ffe14f;text-shadow:0 2px 12px #000a;opacity:0}
+.tz-lab{position:absolute;left:50%;bottom:86px;white-space:nowrap;padding:20px 44px;border-radius:22px;background:#061120e6;border:4px solid #ffe14f;color:#fff;font:800 68px/1 Outfit,Arial,sans-serif;transform-origin:50% 50%;opacity:0}
+
+/* the presenter's name as an extruded 3D title, just above the desk in a full-avatar scene */
+.k3-wrap{position:absolute;inset:0;perspective:1500px;perspective-origin:50% 60%;opacity:0;pointer-events:none}
+.k3{position:absolute;left:960px;display:flex;align-items:center;white-space:nowrap;transform-style:preserve-3d;font:800 156px/1 Outfit,Arial,sans-serif;letter-spacing:.005em}
+.k3-l{position:relative;display:inline-block;transform-style:preserve-3d;transform-origin:50% 100%}
+.k3-sp{width:.3em}
+.k3-l i{position:absolute;left:0;top:0;font-style:normal}
+.k3-sh{color:#061120;filter:blur(14px);opacity:.85;transform:translate(8px,24px) translateZ(-66px);-webkit-text-stroke:10px #061120}
+.k3-f{position:relative;font-weight:800;color:transparent;background:linear-gradient(105deg,#fff 0%,#fff 42%,#fff3a8 50%,#fff 58%,#fff 100%);background-size:280% 100%;-webkit-background-clip:text;background-clip:text}
+.k3-o{color:#10243b;-webkit-text-stroke:9px #10243b;transform:translateZ(-1px)}
+.k3-bar{position:absolute;left:960px;height:14px;border-radius:7px;background:#ffe14f;box-shadow:0 6px 0 #a88a00,0 16px 26px #06112088}

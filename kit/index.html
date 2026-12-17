@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Operator Desk · New episode</title>
+<link rel="stylesheet" href="assets/locked-stage.css"><link rel="stylesheet" href="assets/proof.css"><link rel="stylesheet" href="assets/operator-desk-elements.css"></head><body>
+<main data-composition-id="operator-desk" data-width="1920" data-height="1080" data-duration="14" data-fps="24" style="width:1920px;height:1080px">
+<div id="stage" class="operator-desk-stage" aria-hidden="true"><div class="stage-grain"><div class="stage-grain-field"></div><div class="stage-grain-wash"></div></div></div>
+<!-- Declare this episode's approved finite video/audio sources here before reparenting them. -->
+<!-- Full-avatar scenes: put each scene's wide take inside its own <div class="operator-desk-punch"> in #studio, then give
+     that wrapper to OperatorDeskStage.punchIn with the scene's windows from punch.json (tools/punch_windows.py writes it).
+     After the native render, tools/finish_cuts.py cleans the cut frame at every scene and shot start. -->
+<div id="studio"></div>
+<section id="setup-example" class="clip" data-start="0" data-duration="8" data-track-index="2" style="position:absolute;inset:0;z-index:2"></section>
+<section id="setup-proof" class="clip" data-start="8" data-duration="6" data-track-index="2" style="position:absolute;inset:0;z-index:2"></section>
+<div id="presenter" class="operator-desk-presenter"></div><div id="front-layer" style="position:absolute;inset:0;z-index:9;pointer-events:none"></div>
+</main><script src="assets/gsap.min.js"></script><script src="assets/stage-ripple.js"></script><script src="assets/locked-stage.js"></script><script src="assets/tutorial-guides.js"></script><script src="assets/operator-desk-elements.js"></script>
+<script>const tl=gsap.timeline({paused:true});OperatorDeskStage.mount(tl,{stage:document.getElementById('stage'),presenter:document.getElementById('presenter'),duration:14});OperatorDeskElements.fourStepFlow({container:document.getElementById('setup-example'),tl,duration:8,title:document.title,items:[{title:'Reference',detail:'Illustrative setup — replace with real proof'},{title:'Action',detail:'Supply this episode’s phrase and recording'},{title:'Result',detail:'Show the actual completed output'},{title:'Check',detail:'Validate targets, motion, arms and sound'}]});
+const setupCard=(kicker,line)=>box=>{box.innerHTML='<div class="od-kicker"></div><h2 style="font-size:84px;line-height:1.06;margin:22px 0 0"></h2>';box.children[0].textContent=kicker;box.children[1].textContent=line;};
+OperatorDeskElements.proofShots({container:document.getElementById('setup-proof'),tl,start:8,duration:6,shots:[{at:0,until:3,label:'Illustrative screen one',card:setupCard('Illustrative setup','The larger box beside the corner presenter')},{at:3,until:6,label:'Illustrative screen two',card:setupCard('Illustrative setup','Each screen settles in, then pushes slowly')}],steps:[{text:'1 First step',at:0},{text:'2 Second step',at:3}]});
+window.__timelines={'operator-desk':tl};</script></body></html>

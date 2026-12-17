@@ -1,0 +1,76 @@
+{
+  "schema": 3,
+  "protocol": "docs/method/tutorial-timing.md",
+  "state": "pending; no actions or media verified",
+  "action_ids": [],
+  "source_motion": {
+    "status": "pending",
+    "evidence": []
+  },
+  "speech_action_match": {
+    "status": "pending",
+    "evidence": []
+  },
+  "native_preflight": {
+    "status": "pending",
+    "evidence": []
+  },
+  "encoded_consecutive_frames": {
+    "status": "pending",
+    "evidence": []
+  },
+  "recording_first_four_frames_and_joins": {
+    "status": "pending",
+    "evidence": []
+  },
+  "completed_result_holds": {
+    "status": "pending",
+    "evidence": []
+  },
+  "unresolved": [],
+  "coverage_note": "Empty scaffolding is not a QA pass or episode approval.",
+  "recording_last_four_frames_and_exit_gaps": {
+    "status": "pending",
+    "evidence": []
+  },
+  "full_silhouette_and_target_occlusion": {
+    "status": "pending",
+    "evidence": []
+  },
+  "visual_activity_and_lower_frame_use": {
+    "status": "pending",
+    "evidence": []
+  },
+  "packet_arrival_activation": {
+    "status": "pending",
+    "evidence": []
+  },
+  "final_encoded_audio": {
+    "status": "pending",
+    "evidence": []
+  },
+  "closing_final_frame": {
+    "status": "pending",
+    "evidence": []
+  },
+  "current_starter_loaded": {
+    "status": "pending",
+    "evidence": []
+  },
+  "punch_in_windows_checked_against_words": {
+    "status": "pending",
+    "evidence": []
+  },
+  "punch_in_cut_frames_and_head_in_frame": {
+    "status": "pending",
+    "evidence": []
+  },
+  "proof_box_area_and_presenter_overlap": {
+    "status": "pending",
+    "evidence": []
+  },
+  "proof_box_motion_and_cut_frames": {
+    "status": "pending",
+    "evidence": []
+  }
+}

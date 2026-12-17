@@ -1,0 +1,6 @@
+# Python dependencies. Install with:  python -m pip install -r requirements.txt
+# (scripts/setup.py does this for you.)
+numpy>=1.26
+pillow>=10.1
+onnxruntime>=1.17      # scripts/matte.py, the local presenter cutout. Has wheels for Windows on ARM, macOS and Linux.
+playwright>=1.40       # scripts/screen_take.py only. After installing:  python -m playwright install chromium
