@@ -1,5 +1,8 @@
 # Third-party pieces
 
+The MIT license in LICENSE covers the code, documents and graphics written for this repo. Third-party software, fonts and
+models keep their own licenses, listed here.
+
 This repo ships its own code and one font. Everything else is fetched onto your machine by `scripts/setup.py`, or made there.
 Nothing here is legal advice; read each license for your own use.
 
